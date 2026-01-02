@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>NEET 2026 Revision Tracker</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.subject {
+    margin-bottom: 60px;
+}
+
+.progress-container {
+    background: #ddd;
+    border-radius: 20px;
+    height: 28px;
+    width: 100%;
+    margin: 15px 0;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(to right, #4caf50, #2e7d32);
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    line-height: 28px;
+    transition: 0.3s;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 20px;
+}
+
+th {
+    background: #222;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+}
+
+.light {
+    background: #ffffff;
+}
+
+.dark {
+    background: #e8ecf5;
+}
+
+input[type="checkbox"] {
+    transform: scale(1.6);
+    cursor: pointer;
+}
+</style>
+
+<script>
+function updateProgress(subject) {
+    let checkboxes = document.querySelectorAll("." + subject + " input[type='checkbox']");
+    let checked = document.querySelectorAll("." + subject + " input[type='checkbox']:checked");
+    let percent = Math.round((checked.length / checkboxes.length) * 100);
+
+    document.getElementById(subject + "-bar").style.width = percent + "%";
+    document.getElementById(subject + "-bar").innerText = percent + "%";
+}
+</script>
+</head>
+
+<body>
+
+<h1>📘 NEET 2026 Revision Tracker</h1>
+
+<!-- ================= PHYSICS ================= -->
+<div class="subject physics">
+<h2>🔵 PHYSICS</h2>
+
+<div class="progress-container">
+    <div class="progress-bar" id="physics-bar">0%</div>
+</div>
+
+<table>
+<tr><th>No.</th><th>Chapter</th><th>Done</th></tr>
+
+<tr class="light"><td>1</td><td>Physical World and Measurement</td><td><input type="checkbox" onchange="updateProgress('physics')"></td></tr>
+<tr class="dark"><td>2</td><td>Kinematics</td><td><input type="checkbox" onchange="updateProgress('physics')"></td></tr>
+<tr class="light"><td>3</td><td>Laws of Motion</td><td><input type="checkbox" onchange="updateProgress('physics')"></td></tr>
+<tr class="dark"><td>4</td><td>Work, Energy and Power</td><td><input type="checkbox" onchange="updateProgress('physics')"></td></tr>
+<tr class="light"><td>5</td><td>Motion of System of Particles & Rigid Body</td><td><input type="checkbox" onchange="updateProgress('physics')"></td></tr>
+<tr class="dark"><td>6</td><td>Gravitation</td><td><input type="checkbox" onchange="updateProgress('physics')"></td></tr>
+<tr class="light"><td>7</td><td>Properties of Bulk Matter</td><td><input type="checkbox" onchange="updateProgress('physics')"></td></tr>
+<tr class="dark"><td>8</td><td>Thermodynamics</td><td><input type="checkbox" onchange="updateProgress('physics')"></td></tr>
+<tr class="light"><td>9</td><td>Behaviour of Perfect Gas & Kinetic Theory</td><td><input type="checkbox" onchange="updateProgress('physics')"></td></tr>
+<tr class="dark"><td>10</td><td>Oscillations and Waves</td><td><input type="checkbox" onchange="updateProgress('physics')"></td></tr>
+
+<tr class="light"><td>11</td><td>Electrostatics</td><td><input type="checkbox" onchange="updateProgress('physics')"></td></tr>
+<tr class="dark"><td>12</td><td>Current Electricity</td><td><input type="checkbox" onchange="updateProgress('physics')"></td></tr>
+<tr class="light"><td>13</td><td>Magnetic Effects of Current & Magnetism</td><td><input type="checkbox" onchange="updateProgress('physics')"></td></tr>
+<tr class="dark"><td>14</td><td>Electromagnetic Induction & AC</td><td><input type="checkbox" onchange="updateProgress('physics')"></td></tr>
+<tr class="light"><td>15</td><td>Electromagnetic Waves</td><td><input type="checkbox" onchange="updateProgress('physics')"></td></tr>
+<tr class="dark"><td>16</td><td>Optics</td><td><input type="checkbox" onchange="updateProgress('physics')"></td></tr>
+<tr class="light"><td>17</td><td>Dual Nature of Radiation & Matter</td><td><input type="checkbox" onchange="updateProgress('physics')"></td></tr>
+<tr class="dark"><td>18</td><td>Atoms and Nuclei</td><td><input type="checkbox" onchange="updateProgress('physics')"></td></tr>
+<tr class="light"><td>19</td><td>Electronic Devices</td><td><input type="checkbox" onchange="updateProgress('physics')"></td></tr>
+
+</table>
+</div>
+
+<!-- ================= CHEMISTRY ================= -->
+<div class="subject chemistry">
+<h2>🟢 CHEMISTRY</h2>
+
+<div class="progress-container">
+    <div class="progress-bar" id="chemistry-bar">0%</div>
+</div>
+
+<table>
+<tr><th>No.</th><th>Chapter</th><th>Done</th></tr>
+
+<tr class="light"><td>1</td><td>Some Basic Concepts of Chemistry</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="dark"><td>2</td><td>Structure of Atom</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="light"><td>3</td><td>Classification of Elements & Periodicity</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="dark"><td>4</td><td>Chemical Bonding & Molecular Structure</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="light"><td>5</td><td>States of Matter</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="dark"><td>6</td><td>Thermodynamics</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="light"><td>7</td><td>Equilibrium</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="dark"><td>8</td><td>Redox Reactions</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="light"><td>9</td><td>Hydrogen</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="dark"><td>10</td><td>s-Block Elements</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="light"><td>11</td><td>Some p-Block Elements</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="dark"><td>12</td><td>Organic Chemistry – Basic Principles</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="light"><td>13</td><td>Hydrocarbons</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+
+<tr class="dark"><td>14</td><td>Solid State</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="light"><td>15</td><td>Solutions</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="dark"><td>16</td><td>Electrochemistry</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="light"><td>17</td><td>Chemical Kinetics</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="dark"><td>18</td><td>Surface Chemistry</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="light"><td>19</td><td>General Principles & Metallurgy</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="dark"><td>20</td><td>p-Block Elements</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="light"><td>21</td><td>d & f Block Elements</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="dark"><td>22</td><td>Coordination Compounds</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="light"><td>23</td><td>Haloalkanes & Haloarenes</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="dark"><td>24</td><td>Alcohols, Phenols & Ethers</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="light"><td>25</td><td>Aldehydes, Ketones & Carboxylic Acids</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="dark"><td>26</td><td>Amines</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="light"><td>27</td><td>Biomolecules</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="dark"><td>28</td><td>Polymers</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+<tr class="light"><td>29</td><td>Chemistry in Everyday Life</td><td><input type="checkbox" onchange="updateProgress('chemistry')"></td></tr>
+
+</table>
+</div>
+
+<!-- ================= BIOLOGY ================= -->
+<div class="subject biology">
+<h2>🧬 BIOLOGY</h2>
+
+<div class="progress-container">
+    <div class="progress-bar" id="biology-bar">0%</div>
+</div>
+
+<table>
+<tr><th>No.</th><th>Chapter</th><th>Done</th></tr>
+
+<tr class="light"><td>1</td><td>Diversity in Living World</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="dark"><td>2</td><td>Biological Classification</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="light"><td>3</td><td>Plant Kingdom</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="dark"><td>4</td><td>Animal Kingdom</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="light"><td>5</td><td>Morphology of Flowering Plants</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="dark"><td>6</td><td>Anatomy of Flowering Plants</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="light"><td>7</td><td>Structural Organisation in Animals</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="dark"><td>8</td><td>Cell Structure and Function</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="light"><td>9</td><td>Biomolecules</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="dark"><td>10</td><td>Cell Cycle and Cell Division</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="light"><td>11</td><td>Photosynthesis</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="dark"><td>12</td><td>Respiration in Plants</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="light"><td>13</td><td>Plant Growth and Development</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="dark"><td>14</td><td>Digestion and Absorption</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="light"><td>15</td><td>Breathing and Exchange of Gases</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="dark"><td>16</td><td>Body Fluids and Circulation</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="light"><td>17</td><td>Excretory Products and Elimination</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="dark"><td>18</td><td>Locomotion and Movement</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="light"><td>19</td><td>Neural Control and Coordination</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="dark"><td>20</td><td>Chemical Coordination and Integration</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="light"><td>21</td><td>Reproduction in Organisms</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="dark"><td>22</td><td>Sexual Reproduction in Flowering Plants</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="light"><td>23</td><td>Human Reproduction</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="dark"><td>24</td><td>Reproductive Health</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="light"><td>25</td><td>Principles of Inheritance and Variation</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="dark"><td>26</td><td>Molecular Basis of Inheritance</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="light"><td>27</td><td>Evolution</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="dark"><td>28</td><td>Human Health and Disease</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="light"><td>29</td><td>Strategies for Enhancement in Food Production</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="dark"><td>30</td><td>Microbes in Human Welfare</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="light"><td>31</td><td>Biotechnology: Principles and Processes</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="dark"><td>32</td><td>Biotechnology and its Applications</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="light"><td>33</td><td>Organisms and Populations</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="dark"><td>34</td><td>Ecosystem</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="light"><td>35</td><td>Biodiversity and Conservation</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+<tr class="dark"><td>36</td><td>Environmental Issues</td><td><input type="checkbox" onchange="updateProgress('biology')"></td></tr>
+
+</table>
+</div>
+
+</body>
+</html>
